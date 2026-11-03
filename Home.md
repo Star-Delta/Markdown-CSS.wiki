@@ -1,1 +1,3 @@
-Welcome to the Markdown-CSS wiki!
+# 当CSSについて
+このCSSは、Markdownファイルを文書として可読性を上げるために作成しています。
+
